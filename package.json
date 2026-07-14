@@ -2,6 +2,7 @@
   "name": "nexe-frontend",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://sidm13.github.io/Nex-3-consulting-/",
   "dependencies": {
     "@tanstack/react-query": "^5.59.0",
     "axios": "^1.7.7",

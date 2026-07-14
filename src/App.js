@@ -7,7 +7,7 @@ import Team from "@/pages/Team";
 function App() {
   return (
     <div className="App grain">
-      <BrowserRouter>
+      <BrowserRouter basename={process.env.PUBLIC_URL}>
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/team" element={<Team />} />
